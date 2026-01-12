@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>School Website</title>
+  <link rel="stylesheet" href="./css/all.min.css">
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+  <style>
+    .hero {
+      background-image: url('./hero-bg.png');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      height: 80vh;
+    }
+    .btn2{
+      background-color: rgb(235, 220, 19);
+      color: blue;
+    }
+
+    .btn-hero{
+      color: blue;
+      background-color: white;
+    }
+
+    li {
+      color: white
+    }
+
+    ;
+
+    .nav {
+      background-color: yellow;
+    }
+    .color{
+      color: darkblue;
+    }
+    .btn-send{
+      background-color: lightseagreen;
+      color:blue;
+    }
+    
+
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg bg-warning ">
+    <div class="container nav">
+      <a class="navbar-brand fw-bold color" href="#">WE school for kids</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link color" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link color" href="#">About</a></li>
+          <li class="nav-item"><a class="nav-link color" href="#">Admission</a></li>
+          <li class="nav-item"><a class="nav-link color" href="#">Why Us</a></li>
+          <li class="nav-item"><a class="nav-link color" href="#">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <section class="hero d-flex justify-content-center">
+    <div class="container">
+      <div class="row align-items-center mt-5 ">
+
+        <!-- Text -->
+        <div class="col-md-6 color mb-5 pb-4">
+          <h1 class="fw-bold ">
+            Best way to <br> fund your <br> study abroad
+          </h1>
+
+          <p class="mb-4">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+            sed do eiusmod tempor incididunt ut labore.
+          </p>
+
+          <a href="#" class="btn  btn-hero  rounded-4 mb-4">Read More</a>
+        </div>
+
+        <!-- Image -->
+        <div class="col-md-6 text-center mt-5">
+          <img src="hero.png" class="img-fluid" alt="Back to school">
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- section 2 -->
+  <div class="container">
+    <div class="row d-flex  pt-5">
+      <div class="col-md-8 color mt-5">
+        <h3>Admission open</h3>
+        <p class="mt-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem odio ab vitae dolorum quo aut harum
+          quae! Fuga quas possimus sapiente animi, id deleniti iste? Ab provident repellat nam, enim nostrum ducimus
+          voluptates tenetur nemo facilis nesciunt maxime possimus dolorum porro harum commodi sequi eligendi quia vero
+          doloribus iste quo!</p>
+          <a href="#" class="btn btn2  rounded-pill mt-4 px-4">Read More</a>
+      </div>
+      <div class="col-md-4">
+        <img src="admission.png" class="img-fluid" alt="Back to school">
+      </div>
+    </div>
+  </div>
+<div class="end mt-5">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-6">
+  <h4 class="color  ms-3 mt-5 ">Contact Us</h4>
+  <form action="">
+    <input type="text" class="form-control mb-4 border-bottom border-0 border-dark" placeholder="Name">
+    <input type="email" class="form-control mb-4 border-bottom border-0 border-dark" placeholder="Email">
+    <input type="number" class="form-control mb-4 border-bottom border-0 border-dark" placeholder="Phone Number">
+    <input type="text" class="form-control mt-5 border-bottom border-0 border-dark" placeholder="Message">
+  </form>
+  <button type="submit" class="btn btn-send mt-5 rounded-pill px-3">Send</button>
+      </div>
+      <div class="col-md-6">
+        <img src="./students.jpg" class="img-fluid" alt="">
+      </div>
+    </div>
+  </div>
+</div>
+  <script src="./js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
